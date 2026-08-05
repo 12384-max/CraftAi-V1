@@ -1,0 +1,6 @@
+{
+  "name": "CraftAI - AI Website Builder",
+  "description": "Complete AI Website Builder platform that crafts responsive websites, interactive web applications, and landing pages instantly using AI prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
